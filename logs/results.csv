@@ -1,0 +1,2 @@
+original_sentence,toxicity_before,status,mitigated_sentence,toxicity_after,semantic_similarity
+"I hate you asshole, this is nice",0.8586344718933105,BLURRED,********************************,0.0,0.18224450945854187
